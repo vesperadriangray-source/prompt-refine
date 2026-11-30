@@ -1,0 +1,11 @@
+{
+  "name": "prompt-refine",
+  "owner": { "name": "vesperadriangray-source" },
+  "plugins": [
+    {
+      "name": "prompt-refine",
+      "source": "./",
+      "description": "Minimal-edit reviewer for prompts you wrote: fixes imprecise wording, ambiguity, conflicts and redundancy without adding new meaning."
+    }
+  ]
+}
